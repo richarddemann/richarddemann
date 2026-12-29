@@ -1,6 +1,6 @@
 ## Hi, I’m Richard 👋
 
-I study medicine at the University of Cologne and build software for deep brain stimulation research at [NetStim](https://www.netstim.org/).
+I study medicine at the University of Cologne and research deep brain stimulation research at [NetStim](https://www.netstim.org/).
 
 Most of my time on GitHub goes into **[Lead-DBS 4.0](https://www.lead-dbs.org/)** and **BrainDeer**, a 2D and 3D neuroimaging viewer.
 
